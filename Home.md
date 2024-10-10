@@ -23,6 +23,26 @@ To work on the desktop-specific aspects of the application, use the following co
 C:\Users\Ghost\git\own3d-desktop>yarn start -- -- --localhost
 ```
 
+### Requesting Developer Tools
+
+In OWN3D Pro Desktop there are two developer tools available, the Main Window and the Web View. Usually for frontend development you will want to request the webview developer tools. You can do this by running the following command:
+
+```bash
+--devtools
+```
+
+Get the main window developer tools with:
+
+```bash
+--devtools=main
+```
+
+Get all available developer tools with:
+
+```bash
+--devtools=all
+```
+
 ## Release Management
 
 Details on release management will be explained here soon.
