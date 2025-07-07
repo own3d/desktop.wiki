@@ -1,3 +1,5 @@
+> [!IMPORTANT]  
+> There is currently no support for automatic staging or canary builds. 
 
 # 🚀 Prepare for Release
 
